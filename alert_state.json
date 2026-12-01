@@ -1,7 +1,7 @@
 {
   "is_sleeping": false,
   "last_market_status": "OPEN",
-  "last_run_time": "2026-12-01T09:31:15.067970+00:00",
+  "last_run_time": "2026-12-01T09:35:48.087941+00:00",
   "tracked_signals": [],
   "signal_results": [
     {
@@ -2428,12 +2428,6 @@
     }
   ],
   "trigger_candles": {
-    "MGC": {
-      "type": "PRIORITY_UPPER",
-      "trigger_timestamp": "2026-12-01 04:15:00-05:00",
-      "trigger_low": 3680.5,
-      "trigger_high": 3681.39990234375
-    },
     "SIL": {
       "type": "PRIORITY_UPPER",
       "trigger_timestamp": "2026-12-01 04:15:00-05:00",
