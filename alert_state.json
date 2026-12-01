@@ -1,7 +1,7 @@
 {
   "is_sleeping": false,
   "last_market_status": "OPEN",
-  "last_run_time": "2026-12-01T04:55:45.407481+00:00",
+  "last_run_time": "2026-12-01T05:01:24.063891+00:00",
   "tracked_signals": [
     {
       "symbol": "MGC",
@@ -13,7 +13,7 @@
       "risk": 1.0,
       "reward": 1.5,
       "entry_timestamp": "2026-11-30 23:45:00-05:00",
-      "candles_elapsed": 0,
+      "candles_elapsed": 1,
       "status": "TRACKING"
     }
   ],
@@ -2321,6 +2321,12 @@
       "trigger_timestamp": "2026-11-30 23:45:00-05:00",
       "trigger_low": 3667.0,
       "trigger_high": 3668.10009765625
+    },
+    "SIL": {
+      "type": "PRIORITY_UPPER",
+      "trigger_timestamp": "2026-11-30 23:45:00-05:00",
+      "trigger_low": 43.810001373291016,
+      "trigger_high": 43.810001373291016
     }
   },
   "sent_alerts": {
@@ -2435,6 +2441,7 @@
     "MCL_REVERSAL_CLOSE_UPPER_2026-11-30 23:15:00-05:00": "2026-12-01T04:25:49.293788+00:00",
     "MGC_CROSS_UPPER_2026-11-30 23:30:00-05:00": "2026-12-01T04:45:55.321582+00:00",
     "SIL_CROSS_UPPER_2026-11-30 23:30:00-05:00": "2026-12-01T04:51:01.188871+00:00",
-    "MGC_PRIORITY_UPPER_2026-11-30 23:45:00-05:00": "2026-12-01T04:55:47.286565+00:00"
+    "MGC_PRIORITY_UPPER_2026-11-30 23:45:00-05:00": "2026-12-01T04:55:47.286565+00:00",
+    "SIL_PRIORITY_UPPER_2026-11-30 23:45:00-05:00": "2026-12-01T05:01:26.258511+00:00"
   }
 }
