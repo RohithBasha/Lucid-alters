@@ -1,22 +1,8 @@
 {
   "is_sleeping": false,
   "last_market_status": "OPEN",
-  "last_run_time": "2026-12-01T01:25:43.490140+00:00",
-  "tracked_signals": [
-    {
-      "symbol": "SIL",
-      "type": "PRIORITY_UPPER",
-      "direction": "SHORT",
-      "entry_price": 43.45,
-      "sl": 43.6,
-      "target": 43.23,
-      "risk": 0.15,
-      "reward": 0.22,
-      "entry_timestamp": "2026-11-30 20:15:00-05:00",
-      "candles_elapsed": 0,
-      "status": "TRACKING"
-    }
-  ],
+  "last_run_time": "2026-12-01T01:31:11.534899+00:00",
+  "tracked_signals": [],
   "signal_results": [
     {
       "symbol": "MNQ",
@@ -2803,16 +2789,23 @@
       "candles_to_resolve": 1,
       "entry_timestamp": "2026-11-30 19:45:00-05:00",
       "resolved_at": "2026-12-01T01:01:30.682930+00:00"
+    },
+    {
+      "symbol": "SIL",
+      "type": "PRIORITY_UPPER",
+      "direction": "SHORT",
+      "entry_price": 43.45,
+      "sl": 43.6,
+      "target": 43.23,
+      "exit_price": 43.23,
+      "result": "WIN",
+      "pnl_points": 0.22,
+      "candles_to_resolve": 1,
+      "entry_timestamp": "2026-11-30 20:15:00-05:00",
+      "resolved_at": "2026-12-01T01:31:14.086655+00:00"
     }
   ],
-  "trigger_candles": {
-    "SIL": {
-      "type": "PRIORITY_UPPER",
-      "trigger_timestamp": "2026-11-30 20:15:00-05:00",
-      "trigger_low": 43.42499923706055,
-      "trigger_high": 43.599998474121094
-    }
-  },
+  "trigger_candles": {},
   "sent_alerts": {
     "MNQ_CROSS_UPPER_2026-11-27 10:15:00-05:00": "2026-11-27T15:35:56.767890+00:00",
     "MNQ_CROSS_UPPER_2026-11-27 10:30:00-05:00": "2026-11-27T15:41:03.111817+00:00",
@@ -2984,6 +2977,7 @@
     "MGC_REVERSAL_BREAK_LOWER_2026-11-30 20:00:00-05:00": "2026-12-01T01:10:57.530614+00:00",
     "MGC_REVERSAL_CLOSE_LOWER_2026-11-30 20:00:00-05:00": "2026-12-01T01:11:00.894010+00:00",
     "SIL_CROSS_UPPER_2026-11-30 20:00:00-05:00": "2026-12-01T01:16:05.666476+00:00",
-    "SIL_PRIORITY_UPPER_2026-11-30 20:15:00-05:00": "2026-12-01T01:25:45.258917+00:00"
+    "SIL_PRIORITY_UPPER_2026-11-30 20:15:00-05:00": "2026-12-01T01:25:45.258917+00:00",
+    "MGC_CROSS_LOWER_2026-11-30 20:15:00-05:00": "2026-12-01T01:31:14.649732+00:00"
   }
 }
