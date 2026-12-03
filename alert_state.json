@@ -1,22 +1,8 @@
 {
   "is_sleeping": false,
   "last_market_status": "OPEN",
-  "last_run_time": "2026-12-03T15:25:49.037379+00:00",
-  "tracked_signals": [
-    {
-      "symbol": "MCL",
-      "type": "PRIORITY_LOWER",
-      "direction": "LONG",
-      "entry_price": 84.61,
-      "sl": 84.59,
-      "target": 84.64,
-      "risk": 0.02,
-      "reward": 0.03,
-      "entry_timestamp": "2026-12-03 10:15:00-05:00",
-      "candles_elapsed": 0,
-      "status": "TRACKING"
-    }
-  ],
+  "last_run_time": "2026-12-03T15:31:13.962319+00:00",
+  "tracked_signals": [],
   "signal_results": [
     {
       "symbol": "MCL",
@@ -2761,16 +2747,23 @@
       "candles_to_resolve": 1,
       "entry_timestamp": "2026-12-03 10:00:00-05:00",
       "resolved_at": "2026-12-03T15:16:03.292303+00:00"
+    },
+    {
+      "symbol": "MCL",
+      "type": "PRIORITY_LOWER",
+      "direction": "LONG",
+      "entry_price": 84.61,
+      "sl": 84.59,
+      "target": 84.64,
+      "exit_price": 84.59,
+      "result": "LOSS",
+      "pnl_points": -0.02,
+      "candles_to_resolve": 1,
+      "entry_timestamp": "2026-12-03 10:15:00-05:00",
+      "resolved_at": "2026-12-03T15:31:15.987515+00:00"
     }
   ],
-  "trigger_candles": {
-    "MCL": {
-      "type": "PRIORITY_LOWER",
-      "trigger_timestamp": "2026-12-03 10:15:00-05:00",
-      "trigger_low": 84.58999633789062,
-      "trigger_high": 84.62999725341797
-    }
-  },
+  "trigger_candles": {},
   "sent_alerts": {
     "MGC_PRIORITY_UPPER_2026-12-02 22:00:00-05:00": "2026-12-03T03:10:55.432512+00:00",
     "MCL_CROSS_LOWER_2026-12-02 22:00:00-05:00": "2026-12-03T03:10:57.812173+00:00",
