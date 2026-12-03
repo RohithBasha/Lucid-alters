@@ -1,22 +1,8 @@
 {
   "is_sleeping": false,
   "last_market_status": "OPEN",
-  "last_run_time": "2026-12-03T16:11:05.577296+00:00",
-  "tracked_signals": [
-    {
-      "symbol": "MNQ",
-      "type": "PRIORITY_UPPER",
-      "direction": "SHORT",
-      "entry_price": 27632.0,
-      "sl": 27675.75,
-      "target": 27566.38,
-      "risk": 43.75,
-      "reward": 65.62,
-      "entry_timestamp": "2026-12-03 11:00:00-05:00",
-      "candles_elapsed": 0,
-      "status": "TRACKING"
-    }
-  ],
+  "last_run_time": "2026-12-03T16:16:11.918184+00:00",
+  "tracked_signals": [],
   "signal_results": [
     {
       "symbol": "MCL",
@@ -2789,16 +2775,23 @@
       "candles_to_resolve": 1,
       "entry_timestamp": "2026-12-03 10:30:00-05:00",
       "resolved_at": "2026-12-03T15:46:02.963239+00:00"
+    },
+    {
+      "symbol": "MNQ",
+      "type": "PRIORITY_UPPER",
+      "direction": "SHORT",
+      "entry_price": 27632.0,
+      "sl": 27675.75,
+      "target": 27566.38,
+      "exit_price": 27675.75,
+      "result": "LOSS",
+      "pnl_points": -43.75,
+      "candles_to_resolve": 1,
+      "entry_timestamp": "2026-12-03 11:00:00-05:00",
+      "resolved_at": "2026-12-03T16:16:14.576278+00:00"
     }
   ],
-  "trigger_candles": {
-    "MNQ": {
-      "type": "PRIORITY_UPPER",
-      "trigger_timestamp": "2026-12-03 11:00:00-05:00",
-      "trigger_low": 27598.0,
-      "trigger_high": 27675.75
-    }
-  },
+  "trigger_candles": {},
   "sent_alerts": {
     "MGC_PRIORITY_UPPER_2026-12-02 22:00:00-05:00": "2026-12-03T03:10:55.432512+00:00",
     "MCL_CROSS_LOWER_2026-12-02 22:00:00-05:00": "2026-12-03T03:10:57.812173+00:00",
@@ -2914,6 +2907,8 @@
     "MNQ_PRIORITY_UPPER_2026-12-03 10:30:00-05:00": "2026-12-03T15:40:54.575806+00:00",
     "MNQ_CROSS_UPPER_2026-12-03 10:30:00-05:00": "2026-12-03T15:51:00.115500+00:00",
     "MNQ_CROSS_UPPER_2026-12-03 10:45:00-05:00": "2026-12-03T16:01:34.105875+00:00",
-    "MNQ_PRIORITY_UPPER_2026-12-03 11:00:00-05:00": "2026-12-03T16:11:07.640917+00:00"
+    "MNQ_PRIORITY_UPPER_2026-12-03 11:00:00-05:00": "2026-12-03T16:11:07.640917+00:00",
+    "SIL_CROSS_UPPER_2026-12-03 11:00:00-05:00": "2026-12-03T16:16:15.545674+00:00",
+    "MNQ_CROSS_UPPER_2026-12-03 11:00:00-05:00": "2026-12-03T16:16:16.208654+00:00"
   }
 }
