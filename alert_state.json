@@ -1,7 +1,7 @@
 {
   "is_sleeping": false,
   "last_market_status": "OPEN",
-  "last_run_time": "2026-12-03T06:20:55.718187+00:00",
+  "last_run_time": "2026-12-03T06:25:39.468032+00:00",
   "tracked_signals": [
     {
       "symbol": "SIL",
@@ -13,7 +13,7 @@
       "risk": 0.22,
       "reward": 0.32,
       "entry_timestamp": "2026-12-03 00:45:00-05:00",
-      "candles_elapsed": 3,
+      "candles_elapsed": 4,
       "status": "TRACKING"
     }
   ],
