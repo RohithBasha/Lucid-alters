@@ -1,22 +1,8 @@
 {
   "is_sleeping": false,
   "last_market_status": "OPEN",
-  "last_run_time": "2026-12-04T06:25:55.804549+00:00",
-  "tracked_signals": [
-    {
-      "symbol": "MGC",
-      "type": "PRIORITY_LOWER",
-      "direction": "LONG",
-      "entry_price": 3674.4,
-      "sl": 3673.2,
-      "target": 3676.2,
-      "risk": 1.2,
-      "reward": 1.8,
-      "entry_timestamp": "2026-12-04 01:15:00-05:00",
-      "candles_elapsed": 0,
-      "status": "TRACKING"
-    }
-  ],
+  "last_run_time": "2026-12-04T06:31:09.613036+00:00",
+  "tracked_signals": [],
   "signal_results": [
     {
       "symbol": "MNQ",
@@ -2565,16 +2551,23 @@
       "candles_to_resolve": 1,
       "entry_timestamp": "2026-12-04 01:00:00-05:00",
       "resolved_at": "2026-12-04T06:16:02.699379+00:00"
+    },
+    {
+      "symbol": "MGC",
+      "type": "PRIORITY_LOWER",
+      "direction": "LONG",
+      "entry_price": 3674.4,
+      "sl": 3673.2,
+      "target": 3676.2,
+      "exit_price": 3673.2,
+      "result": "LOSS",
+      "pnl_points": -1.2,
+      "candles_to_resolve": 1,
+      "entry_timestamp": "2026-12-04 01:15:00-05:00",
+      "resolved_at": "2026-12-04T06:31:11.422293+00:00"
     }
   ],
-  "trigger_candles": {
-    "MGC": {
-      "type": "PRIORITY_LOWER",
-      "trigger_timestamp": "2026-12-04 01:15:00-05:00",
-      "trigger_low": 3673.199951171875,
-      "trigger_high": 3675.300048828125
-    }
-  },
+  "trigger_candles": {},
   "sent_alerts": {
     "MGC_PRIORITY_UPPER_2026-12-02 22:00:00-05:00": "2026-12-03T03:10:55.432512+00:00",
     "MCL_CROSS_LOWER_2026-12-02 22:00:00-05:00": "2026-12-03T03:10:57.812173+00:00",
@@ -2769,6 +2762,7 @@
     "MNQ_PRIORITY_LOWER_2026-12-04 00:45:00-05:00": "2026-12-04T06:05:46.937605+00:00",
     "MGC_PRIORITY_LOWER_2026-12-04 01:00:00-05:00": "2026-12-04T06:10:52.655619+00:00",
     "MNQ_CROSS_LOWER_2026-12-04 00:45:00-05:00": "2026-12-04T06:10:55.920313+00:00",
-    "MGC_PRIORITY_LOWER_2026-12-04 01:15:00-05:00": "2026-12-04T06:25:57.344268+00:00"
+    "MGC_PRIORITY_LOWER_2026-12-04 01:15:00-05:00": "2026-12-04T06:25:57.344268+00:00",
+    "MGC_CROSS_LOWER_2026-12-04 01:15:00-05:00": "2026-12-04T06:31:12.081839+00:00"
   }
 }
