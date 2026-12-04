@@ -1,7 +1,7 @@
 {
   "is_sleeping": false,
   "last_market_status": "OPEN",
-  "last_run_time": "2026-12-04T03:20:54.364238+00:00",
+  "last_run_time": "2026-12-04T03:25:46.190570+00:00",
   "tracked_signals": [
     {
       "symbol": "MGC",
@@ -13,7 +13,7 @@
       "risk": 4.7,
       "reward": 7.05,
       "entry_timestamp": "2026-12-03 22:00:00-05:00",
-      "candles_elapsed": 2,
+      "candles_elapsed": 3,
       "status": "TRACKING"
     },
     {
@@ -26,7 +26,59 @@
       "risk": 0.17,
       "reward": 0.26,
       "entry_timestamp": "2026-12-03 22:00:00-05:00",
-      "candles_elapsed": 1,
+      "candles_elapsed": 2,
+      "status": "TRACKING"
+    },
+    {
+      "symbol": "MGC",
+      "type": "PRIORITY_LOWER",
+      "direction": "LONG",
+      "entry_price": 3725.7,
+      "sl": 3725.0,
+      "target": 3726.75,
+      "risk": 0.7,
+      "reward": 1.05,
+      "entry_timestamp": "2026-12-03 22:15:00-05:00",
+      "candles_elapsed": 0,
+      "status": "TRACKING"
+    },
+    {
+      "symbol": "SIL",
+      "type": "PRIORITY_LOWER",
+      "direction": "LONG",
+      "entry_price": 44.87,
+      "sl": 44.85,
+      "target": 44.89,
+      "risk": 0.01,
+      "reward": 0.02,
+      "entry_timestamp": "2026-12-03 22:15:00-05:00",
+      "candles_elapsed": 0,
+      "status": "TRACKING"
+    },
+    {
+      "symbol": "MCL",
+      "type": "PRIORITY_LOWER",
+      "direction": "LONG",
+      "entry_price": 83.75,
+      "sl": 83.74,
+      "target": 83.77,
+      "risk": 0.01,
+      "reward": 0.02,
+      "entry_timestamp": "2026-12-03 22:15:00-05:00",
+      "candles_elapsed": 0,
+      "status": "TRACKING"
+    },
+    {
+      "symbol": "MNQ",
+      "type": "PRIORITY_LOWER",
+      "direction": "LONG",
+      "entry_price": 27187.75,
+      "sl": 27179.0,
+      "target": 27200.88,
+      "risk": 8.75,
+      "reward": 13.12,
+      "entry_timestamp": "2026-12-03 22:15:00-05:00",
+      "candles_elapsed": 0,
       "status": "TRACKING"
     }
   ],
@@ -2261,27 +2313,27 @@
   "trigger_candles": {
     "MCL": {
       "type": "PRIORITY_LOWER",
-      "trigger_timestamp": "2026-12-03 22:00:00-05:00",
-      "trigger_low": 83.62999725341797,
-      "trigger_high": 83.69999694824219
+      "trigger_timestamp": "2026-12-03 22:15:00-05:00",
+      "trigger_low": 83.73999786376953,
+      "trigger_high": 83.83000183105469
     },
     "MNQ": {
       "type": "PRIORITY_LOWER",
-      "trigger_timestamp": "2026-12-03 22:00:00-05:00",
-      "trigger_low": 27182.5,
-      "trigger_high": 27218.0
+      "trigger_timestamp": "2026-12-03 22:15:00-05:00",
+      "trigger_low": 27179.0,
+      "trigger_high": 27214.5
     },
     "MGC": {
       "type": "PRIORITY_LOWER",
-      "trigger_timestamp": "2026-12-03 22:00:00-05:00",
-      "trigger_low": 3717.800048828125,
-      "trigger_high": 3723.5
+      "trigger_timestamp": "2026-12-03 22:15:00-05:00",
+      "trigger_low": 3725.0,
+      "trigger_high": 3726.800048828125
     },
     "SIL": {
       "type": "PRIORITY_LOWER",
-      "trigger_timestamp": "2026-12-03 22:00:00-05:00",
-      "trigger_low": 44.79499816894531,
-      "trigger_high": 44.974998474121094
+      "trigger_timestamp": "2026-12-03 22:15:00-05:00",
+      "trigger_low": 44.85499954223633,
+      "trigger_high": 44.90999984741211
     }
   },
   "sent_alerts": {
@@ -2437,6 +2489,10 @@
     "MGC_PRIORITY_LOWER_2026-12-03 22:00:00-05:00": "2026-12-04T03:10:53.279337+00:00",
     "MCL_PRIORITY_LOWER_2026-12-03 22:00:00-05:00": "2026-12-04T03:10:55.944083+00:00",
     "MNQ_PRIORITY_LOWER_2026-12-03 22:00:00-05:00": "2026-12-04T03:10:58.559133+00:00",
-    "SIL_PRIORITY_LOWER_2026-12-03 22:00:00-05:00": "2026-12-04T03:16:01.959819+00:00"
+    "SIL_PRIORITY_LOWER_2026-12-03 22:00:00-05:00": "2026-12-04T03:16:01.959819+00:00",
+    "MGC_PRIORITY_LOWER_2026-12-03 22:15:00-05:00": "2026-12-04T03:25:47.887079+00:00",
+    "SIL_PRIORITY_LOWER_2026-12-03 22:15:00-05:00": "2026-12-04T03:25:50.520056+00:00",
+    "MCL_PRIORITY_LOWER_2026-12-03 22:15:00-05:00": "2026-12-04T03:25:53.360857+00:00",
+    "MNQ_PRIORITY_LOWER_2026-12-03 22:15:00-05:00": "2026-12-04T03:25:55.994093+00:00"
   }
 }
