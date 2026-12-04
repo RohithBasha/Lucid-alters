@@ -1,8 +1,22 @@
 {
   "is_sleeping": false,
   "last_market_status": "OPEN",
-  "last_run_time": "2026-12-04T11:35:44.781056+00:00",
-  "tracked_signals": [],
+  "last_run_time": "2026-12-04T11:40:54.749853+00:00",
+  "tracked_signals": [
+    {
+      "symbol": "MGC",
+      "type": "PRIORITY_UPPER",
+      "direction": "SHORT",
+      "entry_price": 3676.4,
+      "sl": 3676.8,
+      "target": 3675.8,
+      "risk": 0.4,
+      "reward": 0.6,
+      "entry_timestamp": "2026-12-04 06:30:00-05:00",
+      "candles_elapsed": 0,
+      "status": "TRACKING"
+    }
+  ],
   "signal_results": [
     {
       "symbol": "MNQ",
@@ -2665,7 +2679,20 @@
       "resolved_at": "2026-12-04T11:31:11.641456+00:00"
     }
   ],
-  "trigger_candles": {},
+  "trigger_candles": {
+    "MGC": {
+      "type": "PRIORITY_UPPER",
+      "trigger_timestamp": "2026-12-04 06:30:00-05:00",
+      "trigger_low": 3675.800048828125,
+      "trigger_high": 3676.800048828125
+    },
+    "SIL": {
+      "type": "PRIORITY_UPPER",
+      "trigger_timestamp": "2026-12-04 06:30:00-05:00",
+      "trigger_low": 43.724998474121094,
+      "trigger_high": 43.7400016784668
+    }
+  },
   "sent_alerts": {
     "MCL_CROSS_LOWER_2026-12-03 08:30:00-05:00": "2026-12-03T13:45:58.618464+00:00",
     "MNQ_CROSS_UPPER_2026-12-03 09:30:00-05:00": "2026-12-03T14:45:54.428705+00:00",
@@ -2786,6 +2813,9 @@
     "MNQ_PRIORITY_UPPER_2026-12-04 06:15:00-05:00": "2026-12-04T11:25:49.348945+00:00",
     "MGC_CROSS_UPPER_2026-12-04 06:15:00-05:00": "2026-12-04T11:31:12.400857+00:00",
     "MNQ_CROSS_UPPER_2026-12-04 06:15:00-05:00": "2026-12-04T11:31:13.139418+00:00",
-    "SIL_CROSS_UPPER_2026-12-04 06:15:00-05:00": "2026-12-04T11:35:47.597854+00:00"
+    "SIL_CROSS_UPPER_2026-12-04 06:15:00-05:00": "2026-12-04T11:35:47.597854+00:00",
+    "MGC_PRIORITY_UPPER_2026-12-04 06:30:00-05:00": "2026-12-04T11:40:56.429120+00:00",
+    "SIL_PRIORITY_UPPER_2026-12-04 06:30:00-05:00": "2026-12-04T11:40:59.926333+00:00",
+    "MNQ_CROSS_UPPER_2026-12-04 06:30:00-05:00": "2026-12-04T11:41:02.604880+00:00"
   }
 }
