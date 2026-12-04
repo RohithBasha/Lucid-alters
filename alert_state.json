@@ -1,22 +1,8 @@
 {
   "is_sleeping": false,
   "last_market_status": "OPEN",
-  "last_run_time": "2026-12-04T16:10:53.932179+00:00",
-  "tracked_signals": [
-    {
-      "symbol": "MNQ",
-      "type": "PRIORITY_LOWER",
-      "direction": "LONG",
-      "entry_price": 26951.25,
-      "sl": 26927.25,
-      "target": 26987.25,
-      "risk": 24.0,
-      "reward": 36.0,
-      "entry_timestamp": "2026-12-04 11:00:00-05:00",
-      "candles_elapsed": 0,
-      "status": "TRACKING"
-    }
-  ],
+  "last_run_time": "2026-12-04T16:15:52.814606+00:00",
+  "tracked_signals": [],
   "signal_results": [
     {
       "symbol": "MGC",
@@ -2173,16 +2159,23 @@
       "candles_to_resolve": 1,
       "entry_timestamp": "2026-12-04 10:30:00-05:00",
       "resolved_at": "2026-12-04T15:46:03.285912+00:00"
+    },
+    {
+      "symbol": "MNQ",
+      "type": "PRIORITY_LOWER",
+      "direction": "LONG",
+      "entry_price": 26951.25,
+      "sl": 26927.25,
+      "target": 26987.25,
+      "exit_price": 26927.25,
+      "result": "LOSS",
+      "pnl_points": -24.0,
+      "candles_to_resolve": 1,
+      "entry_timestamp": "2026-12-04 11:00:00-05:00",
+      "resolved_at": "2026-12-04T16:15:55.287133+00:00"
     }
   ],
-  "trigger_candles": {
-    "MNQ": {
-      "type": "PRIORITY_LOWER",
-      "trigger_timestamp": "2026-12-04 11:00:00-05:00",
-      "trigger_low": 26927.25,
-      "trigger_high": 26955.75
-    }
-  },
+  "trigger_candles": {},
   "sent_alerts": {
     "MCL_CROSS_LOWER_2026-12-03 08:30:00-05:00": "2026-12-03T13:45:58.618464+00:00",
     "MNQ_CROSS_UPPER_2026-12-03 09:30:00-05:00": "2026-12-03T14:45:54.428705+00:00",
@@ -2351,6 +2344,7 @@
     "MNQ_PRIORITY_LOWER_2026-12-04 10:30:00-05:00": "2026-12-04T15:40:56.111741+00:00",
     "MNQ_CROSS_LOWER_2026-12-04 10:30:00-05:00": "2026-12-04T15:50:54.039835+00:00",
     "MNQ_CROSS_LOWER_2026-12-04 10:45:00-05:00": "2026-12-04T16:01:27.052127+00:00",
-    "MNQ_PRIORITY_LOWER_2026-12-04 11:00:00-05:00": "2026-12-04T16:10:55.758129+00:00"
+    "MNQ_PRIORITY_LOWER_2026-12-04 11:00:00-05:00": "2026-12-04T16:10:55.758129+00:00",
+    "MNQ_CROSS_LOWER_2026-12-04 11:00:00-05:00": "2026-12-04T16:15:55.870288+00:00"
   }
 }
