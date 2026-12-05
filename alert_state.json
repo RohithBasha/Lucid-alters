@@ -1,7 +1,7 @@
 {
   "is_sleeping": false,
   "last_market_status": "CLOSED",
-  "last_run_time": "2026-12-05T15:55:51.440526+00:00",
+  "last_run_time": "2026-12-05T16:01:23.558899+00:00",
   "tracked_signals": [
     {
       "symbol": "MGC",
