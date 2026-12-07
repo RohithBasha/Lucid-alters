@@ -1,8 +1,35 @@
 {
   "is_sleeping": false,
   "last_market_status": "OPEN",
-  "last_run_time": "2026-12-07T12:35:48.165037+00:00",
-  "tracked_signals": [],
+  "last_run_time": "2026-12-07T12:41:03.058263+00:00",
+  "tracked_signals": [
+    {
+      "symbol": "SIL",
+      "type": "PRIORITY_LOWER",
+      "direction": "LONG",
+      "entry_price": 45.24,
+      "sl": 45.22,
+      "target": 45.27,
+      "risk": 0.02,
+      "reward": 0.03,
+      "entry_timestamp": "2026-12-07 07:30:00-05:00",
+      "candles_elapsed": 0,
+      "status": "TRACKING"
+    },
+    {
+      "symbol": "MNQ",
+      "type": "PRIORITY_LOWER",
+      "direction": "LONG",
+      "entry_price": 26691.0,
+      "sl": 26679.75,
+      "target": 26707.88,
+      "risk": 11.25,
+      "reward": 16.88,
+      "entry_timestamp": "2026-12-07 07:30:00-05:00",
+      "candles_elapsed": 0,
+      "status": "TRACKING"
+    }
+  ],
   "signal_results": [
     {
       "symbol": "MGC",
@@ -2612,9 +2639,15 @@
   "trigger_candles": {
     "SIL": {
       "type": "PRIORITY_LOWER",
-      "trigger_timestamp": "2026-12-07 07:15:00-05:00",
-      "trigger_low": 45.404998779296875,
-      "trigger_high": 45.45500183105469
+      "trigger_timestamp": "2026-12-07 07:30:00-05:00",
+      "trigger_low": 45.220001220703125,
+      "trigger_high": 45.27000045776367
+    },
+    "MNQ": {
+      "type": "PRIORITY_LOWER",
+      "trigger_timestamp": "2026-12-07 07:30:00-05:00",
+      "trigger_low": 26679.75,
+      "trigger_high": 26717.0
     }
   },
   "sent_alerts": {
@@ -2787,6 +2820,8 @@
     "SIL_PRIORITY_LOWER_2026-12-07 07:15:00-05:00": "2026-12-07T12:25:51.988493+00:00",
     "MNQ_PRIORITY_LOWER_2026-12-07 07:15:00-05:00": "2026-12-07T12:25:56.252155+00:00",
     "MGC_CROSS_LOWER_2026-12-07 07:15:00-05:00": "2026-12-07T12:31:24.084258+00:00",
-    "MNQ_CROSS_LOWER_2026-12-07 07:15:00-05:00": "2026-12-07T12:31:24.762883+00:00"
+    "MNQ_CROSS_LOWER_2026-12-07 07:15:00-05:00": "2026-12-07T12:31:24.762883+00:00",
+    "SIL_PRIORITY_LOWER_2026-12-07 07:30:00-05:00": "2026-12-07T12:41:04.716543+00:00",
+    "MNQ_PRIORITY_LOWER_2026-12-07 07:30:00-05:00": "2026-12-07T12:41:08.046921+00:00"
   }
 }
