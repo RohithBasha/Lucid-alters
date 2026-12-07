@@ -1,18 +1,31 @@
 {
   "is_sleeping": false,
-  "last_market_status": "CLOSED",
-  "last_run_time": "2026-12-06T19:25:47.042452+00:00",
+  "last_market_status": "OPEN",
+  "last_run_time": "2026-12-07T00:31:13.784967+00:00",
   "tracked_signals": [
     {
-      "symbol": "MGC",
+      "symbol": "SIL",
       "type": "PRIORITY_UPPER",
       "direction": "SHORT",
-      "entry_price": 3808.3,
-      "sl": 3809.4,
-      "target": 3806.65,
-      "risk": 1.1,
-      "reward": 1.65,
-      "entry_timestamp": "2026-12-04 14:15:00-05:00",
+      "entry_price": 47.28,
+      "sl": 47.42,
+      "target": 47.09,
+      "risk": 0.13,
+      "reward": 0.2,
+      "entry_timestamp": "2026-12-06 19:00:00-05:00",
+      "candles_elapsed": 0,
+      "status": "TRACKING"
+    },
+    {
+      "symbol": "SIL",
+      "type": "PRIORITY_UPPER",
+      "direction": "SHORT",
+      "entry_price": 47.27,
+      "sl": 47.33,
+      "target": 47.19,
+      "risk": 0.06,
+      "reward": 0.08,
+      "entry_timestamp": "2026-12-06 19:15:00-05:00",
       "candles_elapsed": 0,
       "status": "TRACKING"
     }
@@ -2201,14 +2214,28 @@
       "candles_to_resolve": 1,
       "entry_timestamp": "2026-12-04 11:45:00-05:00",
       "resolved_at": "2026-12-04T16:59:47.584833+00:00"
+    },
+    {
+      "symbol": "MGC",
+      "type": "PRIORITY_UPPER",
+      "direction": "SHORT",
+      "entry_price": 3808.3,
+      "sl": 3809.4,
+      "target": 3806.65,
+      "exit_price": 3809.4,
+      "result": "LOSS",
+      "pnl_points": -1.1,
+      "candles_to_resolve": 1,
+      "entry_timestamp": "2026-12-04 14:15:00-05:00",
+      "resolved_at": "2026-12-07T00:31:15.605800+00:00"
     }
   ],
   "trigger_candles": {
-    "MGC": {
+    "SIL": {
       "type": "PRIORITY_UPPER",
-      "trigger_timestamp": "2026-12-04 14:15:00-05:00",
-      "trigger_low": 3807.699951171875,
-      "trigger_high": 3809.39990234375
+      "trigger_timestamp": "2026-12-06 19:15:00-05:00",
+      "trigger_low": 47.17499923706055,
+      "trigger_high": 47.32500076293945
     }
   },
   "sent_alerts": {
@@ -2392,6 +2419,10 @@
     "MCL_CROSS_UPPER_2026-12-04 13:45:00-05:00": "2026-12-04T19:01:25.923652+00:00",
     "MGC_CROSS_UPPER_2026-12-04 14:00:00-05:00": "2026-12-04T19:20:56.175651+00:00",
     "MGC_PRIORITY_UPPER_2026-12-04 14:15:00-05:00": "2026-12-04T19:25:47.489367+00:00",
-    "MCL_CROSS_UPPER_2026-12-04 14:00:00-05:00": "2026-12-04T19:25:50.387741+00:00"
+    "MCL_CROSS_UPPER_2026-12-04 14:00:00-05:00": "2026-12-04T19:25:50.387741+00:00",
+    "MGC_CROSS_UPPER_2026-12-06 19:00:00-05:00": "2026-12-07T00:31:16.084640+00:00",
+    "MGC_CROSS_UPPER_2026-12-06 19:15:00-05:00": "2026-12-07T00:31:16.599324+00:00",
+    "SIL_PRIORITY_UPPER_2026-12-06 19:00:00-05:00": "2026-12-07T00:31:17.291377+00:00",
+    "SIL_PRIORITY_UPPER_2026-12-06 19:15:00-05:00": "2026-12-07T00:31:17.751152+00:00"
   }
 }
