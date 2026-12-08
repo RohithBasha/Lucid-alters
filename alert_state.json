@@ -1,22 +1,8 @@
 {
   "is_sleeping": false,
   "last_market_status": "OPEN",
-  "last_run_time": "2026-12-08T13:55:54.586741+00:00",
-  "tracked_signals": [
-    {
-      "symbol": "SIL",
-      "type": "PRIORITY_LOWER",
-      "direction": "LONG",
-      "entry_price": 45.19,
-      "sl": 45.17,
-      "target": 45.23,
-      "risk": 0.03,
-      "reward": 0.04,
-      "entry_timestamp": "2026-12-08 08:45:00-05:00",
-      "candles_elapsed": 0,
-      "status": "TRACKING"
-    }
-  ],
+  "last_run_time": "2026-12-08T14:01:30.921726+00:00",
+  "tracked_signals": [],
   "signal_results": [
     {
       "symbol": "SIL",
@@ -2495,16 +2481,23 @@
       "candles_to_resolve": 1,
       "entry_timestamp": "2026-12-08 08:30:00-05:00",
       "resolved_at": "2026-12-08T13:46:03.638067+00:00"
+    },
+    {
+      "symbol": "SIL",
+      "type": "PRIORITY_LOWER",
+      "direction": "LONG",
+      "entry_price": 45.19,
+      "sl": 45.17,
+      "target": 45.23,
+      "exit_price": 45.17,
+      "result": "LOSS",
+      "pnl_points": -0.03,
+      "candles_to_resolve": 1,
+      "entry_timestamp": "2026-12-08 08:45:00-05:00",
+      "resolved_at": "2026-12-08T14:01:33.070228+00:00"
     }
   ],
-  "trigger_candles": {
-    "SIL": {
-      "type": "PRIORITY_LOWER",
-      "trigger_timestamp": "2026-12-08 08:45:00-05:00",
-      "trigger_low": 45.16999816894531,
-      "trigger_high": 45.23500061035156
-    }
-  },
+  "trigger_candles": {},
   "sent_alerts": {
     "MCL_PRIORITY_LOWER_2026-12-07 11:45:00-05:00": "2026-12-07T16:55:45.902706+00:00",
     "MNQ_CROSS_LOWER_2026-12-07 11:45:00-05:00": "2026-12-07T16:55:48.955300+00:00",
@@ -2611,6 +2604,8 @@
     "SIL_PRIORITY_LOWER_2026-12-08 08:30:00-05:00": "2026-12-08T13:40:57.644992+00:00",
     "MGC_CROSS_LOWER_2026-12-08 08:30:00-05:00": "2026-12-08T13:50:58.577487+00:00",
     "MGC_CROSS_LOWER_2026-12-08 08:45:00-05:00": "2026-12-08T13:55:56.110429+00:00",
-    "SIL_PRIORITY_LOWER_2026-12-08 08:45:00-05:00": "2026-12-08T13:55:56.578133+00:00"
+    "SIL_PRIORITY_LOWER_2026-12-08 08:45:00-05:00": "2026-12-08T13:55:56.578133+00:00",
+    "SIL_CROSS_LOWER_2026-12-08 08:45:00-05:00": "2026-12-08T14:01:33.631091+00:00",
+    "MNQ_CROSS_LOWER_2026-12-08 08:45:00-05:00": "2026-12-08T14:01:34.339691+00:00"
   }
 }
