@@ -1,7 +1,7 @@
 {
   "is_sleeping": false,
   "last_market_status": "OPEN",
-  "last_run_time": "2026-12-09T05:31:12.326154+00:00",
+  "last_run_time": "2026-12-09T05:35:55.364326+00:00",
   "tracked_signals": [],
   "signal_results": [
     {
@@ -2105,14 +2105,7 @@
       "resolved_at": "2026-12-09T05:31:13.767168+00:00"
     }
   ],
-  "trigger_candles": {
-    "MNQ": {
-      "type": "PRIORITY_LOWER",
-      "trigger_timestamp": "2026-12-09 00:15:00-05:00",
-      "trigger_low": 26429.0,
-      "trigger_high": 26437.75
-    }
-  },
+  "trigger_candles": {},
   "sent_alerts": {
     "MGC_PRIORITY_LOWER_2026-12-08 08:30:00-05:00": "2026-12-08T13:40:55.082547+00:00",
     "SIL_PRIORITY_LOWER_2026-12-08 08:30:00-05:00": "2026-12-08T13:40:57.644992+00:00",
