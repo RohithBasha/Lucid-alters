@@ -1,7 +1,7 @@
 {
   "is_sleeping": false,
   "last_market_status": "OPEN",
-  "last_run_time": "2026-12-10T06:05:43.430498+00:00",
+  "last_run_time": "2026-12-10T06:10:53.415631+00:00",
   "tracked_signals": [
     {
       "symbol": "MGC",
@@ -13,7 +13,7 @@
       "risk": 3.9,
       "reward": 5.85,
       "entry_timestamp": "2026-12-10 00:45:00-05:00",
-      "candles_elapsed": 0,
+      "candles_elapsed": 1,
       "status": "TRACKING"
     }
   ],
@@ -2651,14 +2651,7 @@
       "resolved_at": "2026-12-10T02:31:17.275067+00:00"
     }
   ],
-  "trigger_candles": {
-    "MGC": {
-      "type": "PRIORITY_LOWER",
-      "trigger_timestamp": "2026-12-10 00:45:00-05:00",
-      "trigger_low": 3800.800048828125,
-      "trigger_high": 3807.10009765625
-    }
-  },
+  "trigger_candles": {},
   "sent_alerts": {
     "MNQ_PRIORITY_LOWER_2026-12-08 18:45:00-05:00": "2026-12-09T05:15:56.384500+00:00",
     "MNQ_PRIORITY_LOWER_2026-12-09 00:00:00-05:00": "2026-12-09T05:20:54.742310+00:00",
