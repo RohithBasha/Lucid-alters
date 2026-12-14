@@ -1,48 +1,8 @@
 {
   "is_sleeping": false,
   "last_market_status": "OPEN",
-  "last_run_time": "2026-12-14T00:31:11.311968+00:00",
-  "tracked_signals": [
-    {
-      "symbol": "MGC",
-      "type": "PRIORITY_UPPER",
-      "direction": "SHORT",
-      "entry_price": 3767.3,
-      "sl": 3770.5,
-      "target": 3762.5,
-      "risk": 3.2,
-      "reward": 4.8,
-      "entry_timestamp": "2026-12-13 19:15:00-05:00",
-      "candles_elapsed": 0,
-      "status": "TRACKING"
-    },
-    {
-      "symbol": "SIL",
-      "type": "PRIORITY_UPPER",
-      "direction": "SHORT",
-      "entry_price": 44.17,
-      "sl": 44.22,
-      "target": 44.09,
-      "risk": 0.05,
-      "reward": 0.08,
-      "entry_timestamp": "2026-12-13 19:15:00-05:00",
-      "candles_elapsed": 0,
-      "status": "TRACKING"
-    },
-    {
-      "symbol": "MCL",
-      "type": "PRIORITY_UPPER",
-      "direction": "SHORT",
-      "entry_price": 77.45,
-      "sl": 77.48,
-      "target": 77.4,
-      "risk": 0.03,
-      "reward": 0.05,
-      "entry_timestamp": "2026-12-13 19:15:00-05:00",
-      "candles_elapsed": 0,
-      "status": "TRACKING"
-    }
-  ],
+  "last_run_time": "2026-12-14T00:35:37.874342+00:00",
+  "tracked_signals": [],
   "signal_results": [
     {
       "symbol": "MNQ",
@@ -2409,28 +2369,51 @@
       "candles_to_resolve": 1,
       "entry_timestamp": "2026-12-11 11:45:00-05:00",
       "resolved_at": "2026-12-11T17:01:35.808333+00:00"
+    },
+    {
+      "symbol": "MGC",
+      "type": "PRIORITY_UPPER",
+      "direction": "SHORT",
+      "entry_price": 3767.3,
+      "sl": 3770.5,
+      "target": 3762.5,
+      "exit_price": 3770.5,
+      "result": "LOSS",
+      "pnl_points": -3.2,
+      "candles_to_resolve": 1,
+      "entry_timestamp": "2026-12-13 19:15:00-05:00",
+      "resolved_at": "2026-12-14T00:35:39.982055+00:00"
+    },
+    {
+      "symbol": "SIL",
+      "type": "PRIORITY_UPPER",
+      "direction": "SHORT",
+      "entry_price": 44.17,
+      "sl": 44.22,
+      "target": 44.09,
+      "exit_price": 44.22,
+      "result": "LOSS",
+      "pnl_points": -0.05,
+      "candles_to_resolve": 1,
+      "entry_timestamp": "2026-12-13 19:15:00-05:00",
+      "resolved_at": "2026-12-14T00:35:39.982138+00:00"
+    },
+    {
+      "symbol": "MCL",
+      "type": "PRIORITY_UPPER",
+      "direction": "SHORT",
+      "entry_price": 77.45,
+      "sl": 77.48,
+      "target": 77.4,
+      "exit_price": 77.48,
+      "result": "LOSS",
+      "pnl_points": -0.03,
+      "candles_to_resolve": 1,
+      "entry_timestamp": "2026-12-13 19:15:00-05:00",
+      "resolved_at": "2026-12-14T00:35:39.982190+00:00"
     }
   ],
-  "trigger_candles": {
-    "MGC": {
-      "type": "PRIORITY_UPPER",
-      "trigger_timestamp": "2026-12-13 19:15:00-05:00",
-      "trigger_low": 3764.10009765625,
-      "trigger_high": 3770.5
-    },
-    "SIL": {
-      "type": "PRIORITY_UPPER",
-      "trigger_timestamp": "2026-12-13 19:15:00-05:00",
-      "trigger_low": 44.119998931884766,
-      "trigger_high": 44.220001220703125
-    },
-    "MCL": {
-      "type": "PRIORITY_UPPER",
-      "trigger_timestamp": "2026-12-13 19:15:00-05:00",
-      "trigger_low": 77.44000244140625,
-      "trigger_high": 77.4800033569336
-    }
-  },
+  "trigger_candles": {},
   "sent_alerts": {
     "MGC_CROSS_LOWER_2026-12-10 11:15:00-05:00": "2026-12-10T16:35:49.699301+00:00",
     "MCL_PRIORITY_LOWER_2026-12-10 11:30:00-05:00": "2026-12-10T16:40:59.304887+00:00",
@@ -2612,6 +2595,8 @@
     "SIL_CROSS_UPPER_2026-12-13 19:00:00-05:00": "2026-12-14T00:31:15.202602+00:00",
     "SIL_PRIORITY_UPPER_2026-12-13 19:15:00-05:00": "2026-12-14T00:31:15.885377+00:00",
     "MCL_CROSS_UPPER_2026-12-13 19:00:00-05:00": "2026-12-14T00:31:16.572614+00:00",
-    "MCL_PRIORITY_UPPER_2026-12-13 19:15:00-05:00": "2026-12-14T00:31:17.274059+00:00"
+    "MCL_PRIORITY_UPPER_2026-12-13 19:15:00-05:00": "2026-12-14T00:31:17.274059+00:00",
+    "MGC_CROSS_UPPER_2026-12-13 19:15:00-05:00": "2026-12-14T00:35:40.546059+00:00",
+    "MCL_CROSS_UPPER_2026-12-13 19:15:00-05:00": "2026-12-14T00:35:41.107309+00:00"
   }
 }
