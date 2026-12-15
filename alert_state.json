@@ -1,35 +1,8 @@
 {
   "is_sleeping": false,
   "last_market_status": "OPEN",
-  "last_run_time": "2026-12-15T09:55:40.215943+00:00",
-  "tracked_signals": [
-    {
-      "symbol": "MCL",
-      "type": "PRIORITY_LOWER",
-      "direction": "LONG",
-      "entry_price": 77.04,
-      "sl": 76.98,
-      "target": 77.13,
-      "risk": 0.06,
-      "reward": 0.09,
-      "entry_timestamp": "2026-12-15 04:45:00-05:00",
-      "candles_elapsed": 0,
-      "status": "TRACKING"
-    },
-    {
-      "symbol": "MNQ",
-      "type": "PRIORITY_LOWER",
-      "direction": "LONG",
-      "entry_price": 26384.0,
-      "sl": 26381.25,
-      "target": 26388.12,
-      "risk": 2.75,
-      "reward": 4.12,
-      "entry_timestamp": "2026-12-15 04:45:00-05:00",
-      "candles_elapsed": 0,
-      "status": "TRACKING"
-    }
-  ],
+  "last_run_time": "2026-12-15T10:01:07.398540+00:00",
+  "tracked_signals": [],
   "signal_results": [
     {
       "symbol": "MNQ",
@@ -2592,6 +2565,34 @@
       "candles_to_resolve": 1,
       "entry_timestamp": "2026-12-15 04:15:00-05:00",
       "resolved_at": "2026-12-15T09:30:59.803892+00:00"
+    },
+    {
+      "symbol": "MCL",
+      "type": "PRIORITY_LOWER",
+      "direction": "LONG",
+      "entry_price": 77.04,
+      "sl": 76.98,
+      "target": 77.13,
+      "exit_price": 76.98,
+      "result": "LOSS",
+      "pnl_points": -0.06,
+      "candles_to_resolve": 1,
+      "entry_timestamp": "2026-12-15 04:45:00-05:00",
+      "resolved_at": "2026-12-15T10:01:09.357180+00:00"
+    },
+    {
+      "symbol": "MNQ",
+      "type": "PRIORITY_LOWER",
+      "direction": "LONG",
+      "entry_price": 26384.0,
+      "sl": 26381.25,
+      "target": 26388.12,
+      "exit_price": 26381.25,
+      "result": "LOSS",
+      "pnl_points": -2.75,
+      "candles_to_resolve": 1,
+      "entry_timestamp": "2026-12-15 04:45:00-05:00",
+      "resolved_at": "2026-12-15T10:01:09.357276+00:00"
     }
   ],
   "trigger_candles": {
@@ -2600,12 +2601,6 @@
       "trigger_timestamp": "2026-12-15 04:45:00-05:00",
       "trigger_low": 76.9800033569336,
       "trigger_high": 77.05000305175781
-    },
-    "MNQ": {
-      "type": "PRIORITY_LOWER",
-      "trigger_timestamp": "2026-12-15 04:45:00-05:00",
-      "trigger_low": 26381.25,
-      "trigger_high": 26392.75
     }
   },
   "sent_alerts": {
