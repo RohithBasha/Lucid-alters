@@ -1,22 +1,8 @@
 {
   "is_sleeping": false,
   "last_market_status": "OPEN",
-  "last_run_time": "2026-12-15T16:55:42.480058+00:00",
-  "tracked_signals": [
-    {
-      "symbol": "MCL",
-      "type": "PRIORITY_LOWER",
-      "direction": "LONG",
-      "entry_price": 75.85,
-      "sl": 75.83,
-      "target": 75.88,
-      "risk": 0.02,
-      "reward": 0.03,
-      "entry_timestamp": "2026-12-15 11:45:00-05:00",
-      "candles_elapsed": 0,
-      "status": "TRACKING"
-    }
-  ],
+  "last_run_time": "2026-12-15T17:01:21.685777+00:00",
+  "tracked_signals": [],
   "signal_results": [
     {
       "symbol": "MNQ",
@@ -2159,16 +2145,23 @@
       "candles_to_resolve": 1,
       "entry_timestamp": "2026-12-15 11:30:00-05:00",
       "resolved_at": "2026-12-15T16:45:39.665623+00:00"
+    },
+    {
+      "symbol": "MCL",
+      "type": "PRIORITY_LOWER",
+      "direction": "LONG",
+      "entry_price": 75.85,
+      "sl": 75.83,
+      "target": 75.88,
+      "exit_price": 75.83,
+      "result": "LOSS",
+      "pnl_points": -0.02,
+      "candles_to_resolve": 1,
+      "entry_timestamp": "2026-12-15 11:45:00-05:00",
+      "resolved_at": "2026-12-15T17:01:22.961048+00:00"
     }
   ],
-  "trigger_candles": {
-    "MCL": {
-      "type": "PRIORITY_LOWER",
-      "trigger_timestamp": "2026-12-15 11:45:00-05:00",
-      "trigger_low": 75.83000183105469,
-      "trigger_high": 75.91999816894531
-    }
-  },
+  "trigger_candles": {},
   "sent_alerts": {
     "MNQ_CROSS_UPPER_2026-12-14 10:15:00-05:00": "2026-12-14T15:31:19.219329+00:00",
     "MGC_CROSS_LOWER_2026-12-14 10:30:00-05:00": "2026-12-14T15:40:59.856998+00:00",
@@ -2362,6 +2355,7 @@
     "MCL_REVERSAL_BREAK_LOWER_2026-12-15 11:15:00-05:00": "2026-12-15T16:25:42.988014+00:00",
     "MCL_CROSS_LOWER_2026-12-15 11:15:00-05:00": "2026-12-15T16:25:45.796313+00:00",
     "MCL_PRIORITY_LOWER_2026-12-15 11:30:00-05:00": "2026-12-15T16:41:02.545926+00:00",
-    "MCL_PRIORITY_LOWER_2026-12-15 11:45:00-05:00": "2026-12-15T16:55:44.318315+00:00"
+    "MCL_PRIORITY_LOWER_2026-12-15 11:45:00-05:00": "2026-12-15T16:55:44.318315+00:00",
+    "MCL_CROSS_LOWER_2026-12-15 11:45:00-05:00": "2026-12-15T17:01:23.708444+00:00"
   }
 }
