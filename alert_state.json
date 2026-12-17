@@ -1,7 +1,7 @@
 {
   "is_sleeping": false,
   "last_market_status": "OPEN",
-  "last_run_time": "2026-12-17T05:15:35.659402+00:00",
+  "last_run_time": "2026-12-17T05:20:41.922037+00:00",
   "tracked_signals": [
     {
       "symbol": "MGC",
@@ -13,7 +13,7 @@
       "risk": 1.6,
       "reward": 2.4,
       "entry_timestamp": "2026-12-17 00:00:00-05:00",
-      "candles_elapsed": 0,
+      "candles_elapsed": 1,
       "status": "TRACKING"
     }
   ],
@@ -2470,23 +2470,11 @@
     }
   ],
   "trigger_candles": {
-    "SIL": {
-      "type": "PRIORITY_UPPER",
-      "trigger_timestamp": "2026-12-17 00:00:00-05:00",
-      "trigger_low": 43.03499984741211,
-      "trigger_high": 43.03499984741211
-    },
     "MCL": {
       "type": "PRIORITY_UPPER",
       "trigger_timestamp": "2026-12-17 00:00:00-05:00",
       "trigger_low": 79.9000015258789,
       "trigger_high": 79.9000015258789
-    },
-    "MGC": {
-      "type": "PRIORITY_UPPER",
-      "trigger_timestamp": "2026-12-17 00:00:00-05:00",
-      "trigger_low": 3695.89990234375,
-      "trigger_high": 3698.89990234375
     }
   },
   "sent_alerts": {
