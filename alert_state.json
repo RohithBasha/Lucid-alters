@@ -1,8 +1,35 @@
 {
   "is_sleeping": false,
   "last_market_status": "OPEN",
-  "last_run_time": "2026-12-17T16:50:41.472523+00:00",
-  "tracked_signals": [],
+  "last_run_time": "2026-12-17T16:55:39.849178+00:00",
+  "tracked_signals": [
+    {
+      "symbol": "MCL",
+      "type": "PRIORITY_UPPER",
+      "direction": "SHORT",
+      "entry_price": 81.13,
+      "sl": 81.17,
+      "target": 81.07,
+      "risk": 0.04,
+      "reward": 0.06,
+      "entry_timestamp": "2026-12-17 11:45:00-05:00",
+      "candles_elapsed": 0,
+      "status": "TRACKING"
+    },
+    {
+      "symbol": "MNQ",
+      "type": "PRIORITY_UPPER",
+      "direction": "SHORT",
+      "entry_price": 27532.5,
+      "sl": 27538.0,
+      "target": 27524.25,
+      "risk": 5.5,
+      "reward": 8.25,
+      "entry_timestamp": "2026-12-17 11:45:00-05:00",
+      "candles_elapsed": 0,
+      "status": "TRACKING"
+    }
+  ],
   "signal_results": [
     {
       "symbol": "MNQ",
@@ -2220,9 +2247,15 @@
   "trigger_candles": {
     "MNQ": {
       "type": "PRIORITY_UPPER",
-      "trigger_timestamp": "2026-12-17 11:30:00-05:00",
-      "trigger_low": 27485.0,
-      "trigger_high": 27509.25
+      "trigger_timestamp": "2026-12-17 11:45:00-05:00",
+      "trigger_low": 27525.75,
+      "trigger_high": 27538.0
+    },
+    "MCL": {
+      "type": "PRIORITY_UPPER",
+      "trigger_timestamp": "2026-12-17 11:45:00-05:00",
+      "trigger_low": 81.12999725341797,
+      "trigger_high": 81.16999816894531
     }
   },
   "sent_alerts": {
@@ -2387,6 +2420,9 @@
     "MNQ_PRIORITY_UPPER_2026-12-17 11:15:00-05:00": "2026-12-17T16:25:40.925927+00:00",
     "MNQ_CROSS_UPPER_2026-12-17 11:15:00-05:00": "2026-12-17T16:35:43.694745+00:00",
     "MCL_CROSS_UPPER_2026-12-17 11:30:00-05:00": "2026-12-17T16:40:57.047274+00:00",
-    "MNQ_PRIORITY_UPPER_2026-12-17 11:30:00-05:00": "2026-12-17T16:40:57.656133+00:00"
+    "MNQ_PRIORITY_UPPER_2026-12-17 11:30:00-05:00": "2026-12-17T16:40:57.656133+00:00",
+    "SIL_CROSS_LOWER_2026-12-17 11:45:00-05:00": "2026-12-17T16:55:41.582911+00:00",
+    "MCL_PRIORITY_UPPER_2026-12-17 11:45:00-05:00": "2026-12-17T16:55:42.113133+00:00",
+    "MNQ_PRIORITY_UPPER_2026-12-17 11:45:00-05:00": "2026-12-17T16:55:45.455428+00:00"
   }
 }
