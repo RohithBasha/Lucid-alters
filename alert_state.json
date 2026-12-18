@@ -1,35 +1,8 @@
 {
   "is_sleeping": false,
   "last_market_status": "OPEN",
-  "last_run_time": "2026-12-18T02:55:58.834602+00:00",
-  "tracked_signals": [
-    {
-      "symbol": "MGC",
-      "type": "PRIORITY_LOWER",
-      "direction": "LONG",
-      "entry_price": 3701.2,
-      "sl": 3701.1,
-      "target": 3701.35,
-      "risk": 0.1,
-      "reward": 0.15,
-      "entry_timestamp": "2026-12-17 21:45:00-05:00",
-      "candles_elapsed": 0,
-      "status": "TRACKING"
-    },
-    {
-      "symbol": "SIL",
-      "type": "PRIORITY_LOWER",
-      "direction": "LONG",
-      "entry_price": 42.97,
-      "sl": 42.95,
-      "target": 43.0,
-      "risk": 0.02,
-      "reward": 0.03,
-      "entry_timestamp": "2026-12-17 21:45:00-05:00",
-      "candles_elapsed": 0,
-      "status": "TRACKING"
-    }
-  ],
+  "last_run_time": "2026-12-18T03:01:09.791163+00:00",
+  "tracked_signals": [],
   "signal_results": [
     {
       "symbol": "MNQ",
@@ -2354,15 +2327,37 @@
       "candles_to_resolve": 1,
       "entry_timestamp": "2026-12-17 21:30:00-05:00",
       "resolved_at": "2026-12-18T02:45:52.122772+00:00"
+    },
+    {
+      "symbol": "MGC",
+      "type": "PRIORITY_LOWER",
+      "direction": "LONG",
+      "entry_price": 3701.2,
+      "sl": 3701.1,
+      "target": 3701.35,
+      "exit_price": 3701.1,
+      "result": "LOSS",
+      "pnl_points": -0.1,
+      "candles_to_resolve": 1,
+      "entry_timestamp": "2026-12-17 21:45:00-05:00",
+      "resolved_at": "2026-12-18T03:01:11.538322+00:00"
+    },
+    {
+      "symbol": "SIL",
+      "type": "PRIORITY_LOWER",
+      "direction": "LONG",
+      "entry_price": 42.97,
+      "sl": 42.95,
+      "target": 43.0,
+      "exit_price": 42.95,
+      "result": "LOSS",
+      "pnl_points": -0.02,
+      "candles_to_resolve": 1,
+      "entry_timestamp": "2026-12-17 21:45:00-05:00",
+      "resolved_at": "2026-12-18T03:01:11.538422+00:00"
     }
   ],
   "trigger_candles": {
-    "MGC": {
-      "type": "PRIORITY_LOWER",
-      "trigger_timestamp": "2026-12-17 21:45:00-05:00",
-      "trigger_low": 3701.10009765625,
-      "trigger_high": 3702.800048828125
-    },
     "SIL": {
       "type": "PRIORITY_LOWER",
       "trigger_timestamp": "2026-12-17 21:45:00-05:00",
