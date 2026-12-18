@@ -1,7 +1,7 @@
 {
   "is_sleeping": false,
   "last_market_status": "OPEN",
-  "last_run_time": "2026-12-18T03:20:59.535604+00:00",
+  "last_run_time": "2026-12-18T03:25:44.898365+00:00",
   "tracked_signals": [
     {
       "symbol": "SIL",
@@ -13,7 +13,33 @@
       "risk": 0.08,
       "reward": 0.11,
       "entry_timestamp": "2026-12-17 22:00:00-05:00",
-      "candles_elapsed": 2,
+      "candles_elapsed": 3,
+      "status": "TRACKING"
+    },
+    {
+      "symbol": "MGC",
+      "type": "PRIORITY_LOWER",
+      "direction": "LONG",
+      "entry_price": 3696.7,
+      "sl": 3695.9,
+      "target": 3697.9,
+      "risk": 0.8,
+      "reward": 1.2,
+      "entry_timestamp": "2026-12-17 22:15:00-05:00",
+      "candles_elapsed": 0,
+      "status": "TRACKING"
+    },
+    {
+      "symbol": "SIL",
+      "type": "PRIORITY_LOWER",
+      "direction": "LONG",
+      "entry_price": 42.99,
+      "sl": 42.97,
+      "target": 43.01,
+      "risk": 0.01,
+      "reward": 0.02,
+      "entry_timestamp": "2026-12-17 22:15:00-05:00",
+      "candles_elapsed": 0,
       "status": "TRACKING"
     }
   ],
@@ -2388,9 +2414,15 @@
   "trigger_candles": {
     "SIL": {
       "type": "PRIORITY_LOWER",
-      "trigger_timestamp": "2026-12-17 22:00:00-05:00",
-      "trigger_low": 42.93000030517578,
-      "trigger_high": 43.02000045776367
+      "trigger_timestamp": "2026-12-17 22:15:00-05:00",
+      "trigger_low": 42.970001220703125,
+      "trigger_high": 42.994998931884766
+    },
+    "MGC": {
+      "type": "PRIORITY_LOWER",
+      "trigger_timestamp": "2026-12-17 22:15:00-05:00",
+      "trigger_low": 3695.89990234375,
+      "trigger_high": 3697.199951171875
     }
   },
   "sent_alerts": {
@@ -2498,6 +2530,8 @@
     "SIL_PRIORITY_LOWER_2026-12-17 22:00:00-05:00": "2026-12-18T03:10:56.024577+00:00",
     "MCL_CROSS_UPPER_2026-12-17 21:45:00-05:00": "2026-12-18T03:10:58.492638+00:00",
     "MCL_CROSS_UPPER_2026-12-17 22:00:00-05:00": "2026-12-18T03:10:59.352941+00:00",
-    "MGC_CROSS_LOWER_2026-12-17 22:00:00-05:00": "2026-12-18T03:16:09.500449+00:00"
+    "MGC_CROSS_LOWER_2026-12-17 22:00:00-05:00": "2026-12-18T03:16:09.500449+00:00",
+    "MGC_PRIORITY_LOWER_2026-12-17 22:15:00-05:00": "2026-12-18T03:25:46.700369+00:00",
+    "SIL_PRIORITY_LOWER_2026-12-17 22:15:00-05:00": "2026-12-18T03:25:49.225240+00:00"
   }
 }
