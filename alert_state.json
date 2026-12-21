@@ -1,22 +1,8 @@
 {
   "is_sleeping": false,
   "last_market_status": "OPEN",
-  "last_run_time": "2026-12-21T14:40:52.939489+00:00",
-  "tracked_signals": [
-    {
-      "symbol": "SIL",
-      "type": "PRIORITY_LOWER",
-      "direction": "LONG",
-      "entry_price": 42.49,
-      "sl": 42.46,
-      "target": 42.53,
-      "risk": 0.03,
-      "reward": 0.04,
-      "entry_timestamp": "2026-12-21 09:30:00-05:00",
-      "candles_elapsed": 0,
-      "status": "TRACKING"
-    }
-  ],
+  "last_run_time": "2026-12-21T14:46:03.851281+00:00",
+  "tracked_signals": [],
   "signal_results": [
     {
       "symbol": "MCL",
@@ -2117,15 +2103,23 @@
       "candles_to_resolve": 1,
       "entry_timestamp": "2026-12-21 09:15:00-05:00",
       "resolved_at": "2026-12-21T14:31:02.940537+00:00"
+    },
+    {
+      "symbol": "SIL",
+      "type": "PRIORITY_LOWER",
+      "direction": "LONG",
+      "entry_price": 42.49,
+      "sl": 42.46,
+      "target": 42.53,
+      "exit_price": 42.46,
+      "result": "LOSS",
+      "pnl_points": -0.03,
+      "candles_to_resolve": 1,
+      "entry_timestamp": "2026-12-21 09:30:00-05:00",
+      "resolved_at": "2026-12-21T14:46:05.407303+00:00"
     }
   ],
   "trigger_candles": {
-    "MGC": {
-      "type": "PRIORITY_LOWER",
-      "trigger_timestamp": "2026-12-21 09:15:00-05:00",
-      "trigger_low": 3640.10009765625,
-      "trigger_high": 3641.300048828125
-    },
     "SIL": {
       "type": "PRIORITY_LOWER",
       "trigger_timestamp": "2026-12-21 09:30:00-05:00",
@@ -2299,6 +2293,7 @@
     "MCL_CROSS_UPPER_2026-12-21 09:15:00-05:00": "2026-12-21T14:31:03.576490+00:00",
     "MGC_REVERSAL_BREAK_LOWER_2026-12-21 09:30:00-05:00": "2026-12-21T14:40:54.832538+00:00",
     "MGC_CROSS_LOWER_2026-12-21 09:30:00-05:00": "2026-12-21T14:40:58.160478+00:00",
-    "SIL_PRIORITY_LOWER_2026-12-21 09:30:00-05:00": "2026-12-21T14:40:58.879445+00:00"
+    "SIL_PRIORITY_LOWER_2026-12-21 09:30:00-05:00": "2026-12-21T14:40:58.879445+00:00",
+    "MGC_REVERSAL_CLOSE_LOWER_2026-12-21 09:30:00-05:00": "2026-12-21T14:46:06.106222+00:00"
   }
 }
