@@ -1,22 +1,8 @@
 {
   "is_sleeping": false,
   "last_market_status": "OPEN",
-  "last_run_time": "2026-12-21T00:45:43.499732+00:00",
-  "tracked_signals": [
-    {
-      "symbol": "MGC",
-      "type": "PRIORITY_UPPER",
-      "direction": "SHORT",
-      "entry_price": 3700.8,
-      "sl": 3702.9,
-      "target": 3697.65,
-      "risk": 2.1,
-      "reward": 3.15,
-      "entry_timestamp": "2026-12-20 19:30:00-05:00",
-      "candles_elapsed": 1,
-      "status": "TRACKING"
-    }
-  ],
+  "last_run_time": "2026-12-21T00:50:42.249574+00:00",
+  "tracked_signals": [],
   "signal_results": [
     {
       "symbol": "MGC",
@@ -2439,6 +2425,20 @@
       "candles_to_resolve": 1,
       "entry_timestamp": "2026-12-20 19:30:00-05:00",
       "resolved_at": "2026-12-21T00:45:45.452951+00:00"
+    },
+    {
+      "symbol": "MGC",
+      "type": "PRIORITY_UPPER",
+      "direction": "SHORT",
+      "entry_price": 3700.8,
+      "sl": 3702.9,
+      "target": 3697.65,
+      "exit_price": 3702.9,
+      "result": "LOSS",
+      "pnl_points": -2.1,
+      "candles_to_resolve": 2,
+      "entry_timestamp": "2026-12-20 19:30:00-05:00",
+      "resolved_at": "2026-12-21T00:50:43.500672+00:00"
     }
   ],
   "trigger_candles": {
@@ -2447,12 +2447,6 @@
       "trigger_timestamp": "2026-12-20 19:30:00-05:00",
       "trigger_low": 3700.699951171875,
       "trigger_high": 3702.89990234375
-    },
-    "SIL": {
-      "type": "PRIORITY_UPPER",
-      "trigger_timestamp": "2026-12-20 19:30:00-05:00",
-      "trigger_low": 43.64500045776367,
-      "trigger_high": 43.66999816894531
     }
   },
   "sent_alerts": {
@@ -2609,6 +2603,7 @@
     "SIL_CROSS_UPPER_2026-12-20 19:15:00-05:00": "2026-12-21T00:31:25.225705+00:00",
     "MCL_CROSS_UPPER_2026-12-20 19:15:00-05:00": "2026-12-21T00:31:25.906206+00:00",
     "MGC_PRIORITY_UPPER_2026-12-20 19:30:00-05:00": "2026-12-21T00:41:02.467770+00:00",
-    "SIL_PRIORITY_UPPER_2026-12-20 19:30:00-05:00": "2026-12-21T00:41:03.155427+00:00"
+    "SIL_PRIORITY_UPPER_2026-12-20 19:30:00-05:00": "2026-12-21T00:41:03.155427+00:00",
+    "SIL_CROSS_UPPER_2026-12-20 19:30:00-05:00": "2026-12-21T00:50:43.979295+00:00"
   }
 }
