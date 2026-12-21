@@ -1,8 +1,22 @@
 {
   "is_sleeping": false,
   "last_market_status": "OPEN",
-  "last_run_time": "2026-12-21T08:50:43.189528+00:00",
-  "tracked_signals": [],
+  "last_run_time": "2026-12-21T08:55:45.997473+00:00",
+  "tracked_signals": [
+    {
+      "symbol": "MGC",
+      "type": "PRIORITY_LOWER",
+      "direction": "LONG",
+      "entry_price": 3659.6,
+      "sl": 3659.1,
+      "target": 3660.35,
+      "risk": 0.5,
+      "reward": 0.75,
+      "entry_timestamp": "2026-12-21 03:45:00-05:00",
+      "candles_elapsed": 0,
+      "status": "TRACKING"
+    }
+  ],
   "signal_results": [
     {
       "symbol": "MGC",
@@ -2562,9 +2576,9 @@
     },
     "MGC": {
       "type": "PRIORITY_LOWER",
-      "trigger_timestamp": "2026-12-21 03:30:00-05:00",
-      "trigger_low": 3661.300048828125,
-      "trigger_high": 3662.5
+      "trigger_timestamp": "2026-12-21 03:45:00-05:00",
+      "trigger_low": 3659.10009765625,
+      "trigger_high": 3660.0
     }
   },
   "sent_alerts": {
@@ -2676,6 +2690,8 @@
     "MNQ_CROSS_UPPER_2026-12-21 03:15:00-05:00": "2026-12-21T08:25:52.892845+00:00",
     "MGC_PRIORITY_LOWER_2026-12-21 03:30:00-05:00": "2026-12-21T08:40:45.444482+00:00",
     "SIL_PRIORITY_LOWER_2026-12-21 03:30:00-05:00": "2026-12-21T08:40:48.098943+00:00",
-    "MCL_CROSS_LOWER_2026-12-21 03:15:00-05:00": "2026-12-21T08:40:50.742828+00:00"
+    "MCL_CROSS_LOWER_2026-12-21 03:15:00-05:00": "2026-12-21T08:40:50.742828+00:00",
+    "MGC_PRIORITY_LOWER_2026-12-21 03:45:00-05:00": "2026-12-21T08:55:47.726899+00:00",
+    "MNQ_CROSS_UPPER_2026-12-21 03:30:00-05:00": "2026-12-21T08:55:51.108439+00:00"
   }
 }
