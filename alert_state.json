@@ -1,17 +1,17 @@
 {
   "is_sleeping": false,
   "last_market_status": "OPEN",
-  "last_run_time": "2026-12-22T05:40:49.753254+00:00",
+  "last_run_time": "2026-12-22T05:45:43.049979+00:00",
   "tracked_signals": [
     {
-      "symbol": "MNQ",
+      "symbol": "MCL",
       "type": "PRIORITY_LOWER",
       "direction": "LONG",
-      "entry_price": 28037.25,
-      "sl": 28026.5,
-      "target": 28053.38,
-      "risk": 10.75,
-      "reward": 16.12,
+      "entry_price": 81.33,
+      "sl": 81.32,
+      "target": 81.35,
+      "risk": 0.01,
+      "reward": 0.02,
       "entry_timestamp": "2026-12-22 00:30:00-05:00",
       "candles_elapsed": 0,
       "status": "TRACKING"
@@ -2495,6 +2495,20 @@
       "candles_to_resolve": 1,
       "entry_timestamp": "2026-12-22 00:15:00-05:00",
       "resolved_at": "2026-12-22T05:35:49.850057+00:00"
+    },
+    {
+      "symbol": "MNQ",
+      "type": "PRIORITY_LOWER",
+      "direction": "LONG",
+      "entry_price": 28037.25,
+      "sl": 28026.5,
+      "target": 28053.38,
+      "exit_price": 28026.5,
+      "result": "LOSS",
+      "pnl_points": -10.75,
+      "candles_to_resolve": 1,
+      "entry_timestamp": "2026-12-22 00:30:00-05:00",
+      "resolved_at": "2026-12-22T05:45:44.275071+00:00"
     }
   ],
   "trigger_candles": {
@@ -2503,6 +2517,12 @@
       "trigger_timestamp": "2026-12-22 00:30:00-05:00",
       "trigger_low": 28026.5,
       "trigger_high": 28045.0
+    },
+    "MCL": {
+      "type": "PRIORITY_LOWER",
+      "trigger_timestamp": "2026-12-22 00:30:00-05:00",
+      "trigger_low": 81.31999969482422,
+      "trigger_high": 81.41000366210938
     }
   },
   "sent_alerts": {
@@ -2656,6 +2676,7 @@
     "MNQ_CROSS_LOWER_2026-12-22 00:15:00-05:00": "2026-12-22T05:35:51.670908+00:00",
     "MGC_CROSS_LOWER_2026-12-22 00:30:00-05:00": "2026-12-22T05:40:51.713414+00:00",
     "SIL_CROSS_LOWER_2026-12-22 00:30:00-05:00": "2026-12-22T05:40:52.401492+00:00",
-    "MNQ_PRIORITY_LOWER_2026-12-22 00:30:00-05:00": "2026-12-22T05:40:53.068514+00:00"
+    "MNQ_PRIORITY_LOWER_2026-12-22 00:30:00-05:00": "2026-12-22T05:40:53.068514+00:00",
+    "MCL_PRIORITY_LOWER_2026-12-22 00:30:00-05:00": "2026-12-22T05:45:44.739491+00:00"
   }
 }
