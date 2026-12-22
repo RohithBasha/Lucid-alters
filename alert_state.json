@@ -1,7 +1,7 @@
 {
   "is_sleeping": false,
   "last_market_status": "OPEN",
-  "last_run_time": "2026-12-22T06:40:48.009717+00:00",
+  "last_run_time": "2026-12-22T06:46:02.043087+00:00",
   "tracked_signals": [
     {
       "symbol": "MNQ",
@@ -13,7 +13,7 @@
       "risk": 44.5,
       "reward": 66.75,
       "entry_timestamp": "2026-12-22 00:45:00-05:00",
-      "candles_elapsed": 4,
+      "candles_elapsed": 5,
       "status": "TRACKING"
     }
   ],
