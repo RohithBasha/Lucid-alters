@@ -1,22 +1,8 @@
 {
   "is_sleeping": false,
   "last_market_status": "OPEN",
-  "last_run_time": "2026-12-23T18:10:50.870160+00:00",
-  "tracked_signals": [
-    {
-      "symbol": "MGC",
-      "type": "PRIORITY_UPPER",
-      "direction": "SHORT",
-      "entry_price": 3623.1,
-      "sl": 3625.5,
-      "target": 3619.5,
-      "risk": 2.4,
-      "reward": 3.6,
-      "entry_timestamp": "2026-12-23 13:00:00-05:00",
-      "candles_elapsed": 0,
-      "status": "TRACKING"
-    }
-  ],
+  "last_run_time": "2026-12-23T18:15:49.905206+00:00",
+  "tracked_signals": [],
   "signal_results": [
     {
       "symbol": "MCL",
@@ -2411,22 +2397,23 @@
       "candles_to_resolve": 1,
       "entry_timestamp": "2026-12-23 12:45:00-05:00",
       "resolved_at": "2026-12-23T18:01:03.548574+00:00"
+    },
+    {
+      "symbol": "MGC",
+      "type": "PRIORITY_UPPER",
+      "direction": "SHORT",
+      "entry_price": 3623.1,
+      "sl": 3625.5,
+      "target": 3619.5,
+      "exit_price": 3625.5,
+      "result": "LOSS",
+      "pnl_points": -2.4,
+      "candles_to_resolve": 1,
+      "entry_timestamp": "2026-12-23 13:00:00-05:00",
+      "resolved_at": "2026-12-23T18:15:51.857378+00:00"
     }
   ],
-  "trigger_candles": {
-    "MGC": {
-      "type": "PRIORITY_UPPER",
-      "trigger_timestamp": "2026-12-23 13:00:00-05:00",
-      "trigger_low": 3623.10009765625,
-      "trigger_high": 3625.5
-    },
-    "SIL": {
-      "type": "PRIORITY_UPPER",
-      "trigger_timestamp": "2026-12-23 12:45:00-05:00",
-      "trigger_low": 41.93000030517578,
-      "trigger_high": 41.959999084472656
-    }
-  },
+  "trigger_candles": {},
   "sent_alerts": {
     "MCL_PRIORITY_LOWER_2026-12-22 22:45:00-05:00": "2026-12-23T03:55:43.456836+00:00",
     "MCL_CROSS_LOWER_2026-12-22 22:45:00-05:00": "2026-12-23T04:01:09.570293+00:00",
@@ -2569,6 +2556,7 @@
     "MNQ_CROSS_UPPER_2026-12-23 12:30:00-05:00": "2026-12-23T17:55:46.874591+00:00",
     "MGC_PRIORITY_UPPER_2026-12-23 13:00:00-05:00": "2026-12-23T18:10:53.195120+00:00",
     "SIL_REVERSAL_BREAK_UPPER_2026-12-23 13:00:00-05:00": "2026-12-23T18:10:56.881633+00:00",
-    "SIL_CROSS_UPPER_2026-12-23 13:00:00-05:00": "2026-12-23T18:10:59.433118+00:00"
+    "SIL_CROSS_UPPER_2026-12-23 13:00:00-05:00": "2026-12-23T18:10:59.433118+00:00",
+    "SIL_REVERSAL_CLOSE_UPPER_2026-12-23 13:00:00-05:00": "2026-12-23T18:15:52.382643+00:00"
   }
 }
