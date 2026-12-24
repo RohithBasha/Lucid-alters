@@ -1,22 +1,8 @@
 {
   "is_sleeping": false,
   "last_market_status": "OPEN",
-  "last_run_time": "2026-12-24T03:10:49.548066+00:00",
-  "tracked_signals": [
-    {
-      "symbol": "MGC",
-      "type": "PRIORITY_UPPER",
-      "direction": "SHORT",
-      "entry_price": 3649.9,
-      "sl": 3650.6,
-      "target": 3648.85,
-      "risk": 0.7,
-      "reward": 1.05,
-      "entry_timestamp": "2026-12-23 22:00:00-05:00",
-      "candles_elapsed": 0,
-      "status": "TRACKING"
-    }
-  ],
+  "last_run_time": "2026-12-24T03:15:40.291820+00:00",
+  "tracked_signals": [],
   "signal_results": [
     {
       "symbol": "MCL",
@@ -2439,15 +2425,23 @@
       "candles_to_resolve": 1,
       "entry_timestamp": "2026-12-23 14:00:00-05:00",
       "resolved_at": "2026-12-23T19:15:59.050462+00:00"
+    },
+    {
+      "symbol": "MGC",
+      "type": "PRIORITY_UPPER",
+      "direction": "SHORT",
+      "entry_price": 3649.9,
+      "sl": 3650.6,
+      "target": 3648.85,
+      "exit_price": 3650.6,
+      "result": "LOSS",
+      "pnl_points": -0.7,
+      "candles_to_resolve": 1,
+      "entry_timestamp": "2026-12-23 22:00:00-05:00",
+      "resolved_at": "2026-12-24T03:15:41.901873+00:00"
     }
   ],
   "trigger_candles": {
-    "MGC": {
-      "type": "PRIORITY_UPPER",
-      "trigger_timestamp": "2026-12-23 22:00:00-05:00",
-      "trigger_low": 3648.300048828125,
-      "trigger_high": 3650.60009765625
-    },
     "SIL": {
       "type": "PRIORITY_UPPER",
       "trigger_timestamp": "2026-12-23 22:00:00-05:00",
@@ -2608,6 +2602,7 @@
     "SIL_CROSS_UPPER_2026-12-23 21:45:00-05:00": "2026-12-24T03:01:07.743429+00:00",
     "MCL_CROSS_LOWER_2026-12-23 21:45:00-05:00": "2026-12-24T03:01:08.266935+00:00",
     "MGC_PRIORITY_UPPER_2026-12-23 22:00:00-05:00": "2026-12-24T03:10:51.310886+00:00",
-    "SIL_PRIORITY_UPPER_2026-12-23 22:00:00-05:00": "2026-12-24T03:10:54.467617+00:00"
+    "SIL_PRIORITY_UPPER_2026-12-23 22:00:00-05:00": "2026-12-24T03:10:54.467617+00:00",
+    "MCL_CROSS_LOWER_2026-12-23 22:00:00-05:00": "2026-12-24T03:15:42.537573+00:00"
   }
 }
