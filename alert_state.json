@@ -1,22 +1,8 @@
 {
   "is_sleeping": false,
   "last_market_status": "OPEN",
-  "last_run_time": "2026-12-28T03:40:45.857913+00:00",
-  "tracked_signals": [
-    {
-      "symbol": "MGC",
-      "type": "PRIORITY_LOWER",
-      "direction": "LONG",
-      "entry_price": 3606.0,
-      "sl": 3605.8,
-      "target": 3606.3,
-      "risk": 0.2,
-      "reward": 0.3,
-      "entry_timestamp": "2026-12-27 22:30:00-05:00",
-      "candles_elapsed": 0,
-      "status": "TRACKING"
-    }
-  ],
+  "last_run_time": "2026-12-28T03:45:50.093367+00:00",
+  "tracked_signals": [],
   "signal_results": [
     {
       "symbol": "MNQ",
@@ -2145,16 +2131,23 @@
       "candles_to_resolve": 1,
       "entry_timestamp": "2026-12-27 22:15:00-05:00",
       "resolved_at": "2026-12-28T03:30:52.148253+00:00"
+    },
+    {
+      "symbol": "MGC",
+      "type": "PRIORITY_LOWER",
+      "direction": "LONG",
+      "entry_price": 3606.0,
+      "sl": 3605.8,
+      "target": 3606.3,
+      "exit_price": 3605.8,
+      "result": "LOSS",
+      "pnl_points": -0.2,
+      "candles_to_resolve": 1,
+      "entry_timestamp": "2026-12-27 22:30:00-05:00",
+      "resolved_at": "2026-12-28T03:45:51.351197+00:00"
     }
   ],
-  "trigger_candles": {
-    "MGC": {
-      "type": "PRIORITY_LOWER",
-      "trigger_timestamp": "2026-12-27 22:30:00-05:00",
-      "trigger_low": 3605.800048828125,
-      "trigger_high": 3607.0
-    }
-  },
+  "trigger_candles": {},
   "sent_alerts": {
     "SIL_PRIORITY_LOWER_2026-12-23 09:15:00-05:00": "2026-12-23T14:25:52.612424+00:00",
     "MNQ_CROSS_LOWER_2026-12-23 09:00:00-05:00": "2026-12-23T14:25:55.652807+00:00",
@@ -2290,6 +2283,7 @@
     "MGC_PRIORITY_LOWER_2026-12-27 22:15:00-05:00": "2026-12-28T03:25:43.783229+00:00",
     "SIL_PRIORITY_LOWER_2026-12-27 22:15:00-05:00": "2026-12-28T03:25:46.948639+00:00",
     "SIL_CROSS_LOWER_2026-12-27 22:15:00-05:00": "2026-12-28T03:35:57.335995+00:00",
-    "MGC_PRIORITY_LOWER_2026-12-27 22:30:00-05:00": "2026-12-28T03:40:47.383037+00:00"
+    "MGC_PRIORITY_LOWER_2026-12-27 22:30:00-05:00": "2026-12-28T03:40:47.383037+00:00",
+    "MGC_CROSS_LOWER_2026-12-27 22:30:00-05:00": "2026-12-28T03:45:51.839678+00:00"
   }
 }
