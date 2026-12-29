@@ -1,8 +1,22 @@
 {
   "is_sleeping": false,
   "last_market_status": "OPEN",
-  "last_run_time": "2026-12-29T15:35:57.269641+00:00",
-  "tracked_signals": [],
+  "last_run_time": "2026-12-29T15:40:58.421194+00:00",
+  "tracked_signals": [
+    {
+      "symbol": "MGC",
+      "type": "PRIORITY_LOWER",
+      "direction": "LONG",
+      "entry_price": 3574.8,
+      "sl": 3574.1,
+      "target": 3575.85,
+      "risk": 0.7,
+      "reward": 1.05,
+      "entry_timestamp": "2026-12-29 10:30:00-05:00",
+      "candles_elapsed": 0,
+      "status": "TRACKING"
+    }
+  ],
   "signal_results": [
     {
       "symbol": "MNQ",
@@ -2245,7 +2259,20 @@
       "resolved_at": "2026-12-29T15:31:00.705594+00:00"
     }
   ],
-  "trigger_candles": {},
+  "trigger_candles": {
+    "MGC": {
+      "type": "PRIORITY_LOWER",
+      "trigger_timestamp": "2026-12-29 10:30:00-05:00",
+      "trigger_low": 3574.10009765625,
+      "trigger_high": 3578.199951171875
+    },
+    "SIL": {
+      "type": "PRIORITY_LOWER",
+      "trigger_timestamp": "2026-12-29 10:30:00-05:00",
+      "trigger_low": 42.005001068115234,
+      "trigger_high": 42.09000015258789
+    }
+  },
   "sent_alerts": {
     "MCL_PRIORITY_LOWER_2026-12-28 11:00:00-05:00": "2026-12-28T16:10:50.364817+00:00",
     "MCL_CROSS_LOWER_2026-12-28 11:15:00-05:00": "2026-12-28T16:40:52.213654+00:00",
@@ -2395,6 +2422,9 @@
     "SIL_PRIORITY_LOWER_2026-12-29 10:15:00-05:00": "2026-12-29T15:25:44.806714+00:00",
     "MNQ_CROSS_UPPER_2026-12-29 10:15:00-05:00": "2026-12-29T15:25:47.700791+00:00",
     "MGC_CROSS_LOWER_2026-12-29 10:15:00-05:00": "2026-12-29T15:35:58.877111+00:00",
-    "SIL_CROSS_LOWER_2026-12-29 10:15:00-05:00": "2026-12-29T15:35:59.595122+00:00"
+    "SIL_CROSS_LOWER_2026-12-29 10:15:00-05:00": "2026-12-29T15:35:59.595122+00:00",
+    "MGC_PRIORITY_LOWER_2026-12-29 10:30:00-05:00": "2026-12-29T15:41:01.346313+00:00",
+    "SIL_PRIORITY_LOWER_2026-12-29 10:30:00-05:00": "2026-12-29T15:41:04.917120+00:00",
+    "MNQ_CROSS_UPPER_2026-12-29 10:30:00-05:00": "2026-12-29T15:41:08.180345+00:00"
   }
 }
