@@ -1,7 +1,7 @@
 {
   "is_sleeping": false,
   "last_market_status": "OPEN",
-  "last_run_time": "2026-12-30T05:25:45.612831+00:00",
+  "last_run_time": "2026-12-30T05:31:16.414136+00:00",
   "tracked_signals": [
     {
       "symbol": "MGC",
@@ -13,33 +13,7 @@
       "risk": 1.6,
       "reward": 2.4,
       "entry_timestamp": "2026-12-30 00:15:00-05:00",
-      "candles_elapsed": 0,
-      "status": "TRACKING"
-    },
-    {
-      "symbol": "SIL",
-      "type": "PRIORITY_UPPER",
-      "direction": "SHORT",
-      "entry_price": 41.61,
-      "sl": 41.63,
-      "target": 41.58,
-      "risk": 0.02,
-      "reward": 0.03,
-      "entry_timestamp": "2026-12-30 00:15:00-05:00",
-      "candles_elapsed": 0,
-      "status": "TRACKING"
-    },
-    {
-      "symbol": "MNQ",
-      "type": "PRIORITY_UPPER",
-      "direction": "SHORT",
-      "entry_price": 28139.5,
-      "sl": 28141.75,
-      "target": 28136.12,
-      "risk": 2.25,
-      "reward": 3.38,
-      "entry_timestamp": "2026-12-30 00:15:00-05:00",
-      "candles_elapsed": 0,
+      "candles_elapsed": 1,
       "status": "TRACKING"
     }
   ],
@@ -2661,6 +2635,34 @@
       "candles_to_resolve": 1,
       "entry_timestamp": "2026-12-30 00:00:00-05:00",
       "resolved_at": "2026-12-30T05:25:46.834975+00:00"
+    },
+    {
+      "symbol": "SIL",
+      "type": "PRIORITY_UPPER",
+      "direction": "SHORT",
+      "entry_price": 41.61,
+      "sl": 41.63,
+      "target": 41.58,
+      "exit_price": 41.63,
+      "result": "LOSS",
+      "pnl_points": -0.02,
+      "candles_to_resolve": 1,
+      "entry_timestamp": "2026-12-30 00:15:00-05:00",
+      "resolved_at": "2026-12-30T05:31:17.270801+00:00"
+    },
+    {
+      "symbol": "MNQ",
+      "type": "PRIORITY_UPPER",
+      "direction": "SHORT",
+      "entry_price": 28139.5,
+      "sl": 28141.75,
+      "target": 28136.12,
+      "exit_price": 28141.75,
+      "result": "LOSS",
+      "pnl_points": -2.25,
+      "candles_to_resolve": 1,
+      "entry_timestamp": "2026-12-30 00:15:00-05:00",
+      "resolved_at": "2026-12-30T05:31:17.270868+00:00"
     }
   ],
   "trigger_candles": {
