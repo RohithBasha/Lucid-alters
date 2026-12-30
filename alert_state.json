@@ -1,7 +1,7 @@
 {
   "is_sleeping": false,
   "last_market_status": "OPEN",
-  "last_run_time": "2026-12-30T12:45:45.888045+00:00",
+  "last_run_time": "2026-12-30T12:50:50.669290+00:00",
   "tracked_signals": [
     {
       "symbol": "MGC",
@@ -13,7 +13,7 @@
       "risk": 2.6,
       "reward": 3.9,
       "entry_timestamp": "2026-12-30 07:30:00-05:00",
-      "candles_elapsed": 1,
+      "candles_elapsed": 2,
       "status": "TRACKING"
     }
   ],
