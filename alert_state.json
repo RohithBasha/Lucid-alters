@@ -1,21 +1,8 @@
 {
   "is_sleeping": false,
   "last_market_status": "OPEN",
-  "last_run_time": "2026-12-31T03:21:05.447359+00:00",
+  "last_run_time": "2026-12-31T03:25:49.285540+00:00",
   "tracked_signals": [
-    {
-      "symbol": "MGC",
-      "type": "PRIORITY_UPPER",
-      "direction": "SHORT",
-      "entry_price": 3580.3,
-      "sl": 3581.6,
-      "target": 3578.35,
-      "risk": 1.3,
-      "reward": 1.95,
-      "entry_timestamp": "2026-12-30 22:00:00-05:00",
-      "candles_elapsed": 0,
-      "status": "TRACKING"
-    },
     {
       "symbol": "MNQ",
       "type": "PRIORITY_UPPER",
@@ -26,20 +13,7 @@
       "risk": 16.0,
       "reward": 24.0,
       "entry_timestamp": "2026-12-30 21:45:00-05:00",
-      "candles_elapsed": 0,
-      "status": "TRACKING"
-    },
-    {
-      "symbol": "MNQ",
-      "type": "PRIORITY_UPPER",
-      "direction": "SHORT",
-      "entry_price": 27863.75,
-      "sl": 27878.5,
-      "target": 27841.62,
-      "risk": 14.75,
-      "reward": 22.12,
-      "entry_timestamp": "2026-12-30 22:00:00-05:00",
-      "candles_elapsed": 0,
+      "candles_elapsed": 1,
       "status": "TRACKING"
     }
   ],
@@ -2423,6 +2397,34 @@
       "candles_to_resolve": 1,
       "entry_timestamp": "2026-12-30 12:00:00-05:00",
       "resolved_at": "2026-12-30T17:25:40.388424+00:00"
+    },
+    {
+      "symbol": "MGC",
+      "type": "PRIORITY_UPPER",
+      "direction": "SHORT",
+      "entry_price": 3580.3,
+      "sl": 3581.6,
+      "target": 3578.35,
+      "exit_price": 3581.6,
+      "result": "LOSS",
+      "pnl_points": -1.3,
+      "candles_to_resolve": 1,
+      "entry_timestamp": "2026-12-30 22:00:00-05:00",
+      "resolved_at": "2026-12-31T03:25:50.459754+00:00"
+    },
+    {
+      "symbol": "MNQ",
+      "type": "PRIORITY_UPPER",
+      "direction": "SHORT",
+      "entry_price": 27863.75,
+      "sl": 27878.5,
+      "target": 27841.62,
+      "exit_price": 27878.5,
+      "result": "LOSS",
+      "pnl_points": -14.75,
+      "candles_to_resolve": 1,
+      "entry_timestamp": "2026-12-30 22:00:00-05:00",
+      "resolved_at": "2026-12-31T03:25:50.459964+00:00"
     }
   ],
   "trigger_candles": {
