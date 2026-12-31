@@ -1,19 +1,19 @@
 {
   "is_sleeping": false,
   "last_market_status": "OPEN",
-  "last_run_time": "2026-12-31T04:15:48.357569+00:00",
+  "last_run_time": "2026-12-31T04:20:49.543001+00:00",
   "tracked_signals": [
     {
-      "symbol": "MNQ",
+      "symbol": "MGC",
       "type": "PRIORITY_UPPER",
       "direction": "SHORT",
-      "entry_price": 27868.0,
-      "sl": 27884.0,
-      "target": 27844.0,
-      "risk": 16.0,
-      "reward": 24.0,
-      "entry_timestamp": "2026-12-30 21:45:00-05:00",
-      "candles_elapsed": 11,
+      "entry_price": 3581.7,
+      "sl": 3583.2,
+      "target": 3579.45,
+      "risk": 1.5,
+      "reward": 2.25,
+      "entry_timestamp": "2026-12-30 22:45:00-05:00",
+      "candles_elapsed": 0,
       "status": "TRACKING"
     }
   ],
@@ -2425,20 +2425,28 @@
       "candles_to_resolve": 1,
       "entry_timestamp": "2026-12-30 22:00:00-05:00",
       "resolved_at": "2026-12-31T03:25:50.459964+00:00"
+    },
+    {
+      "symbol": "MNQ",
+      "type": "PRIORITY_UPPER",
+      "direction": "SHORT",
+      "entry_price": 27868.0,
+      "sl": 27884.0,
+      "target": 27844.0,
+      "exit_price": 27844.0,
+      "result": "WIN",
+      "pnl_points": 24.0,
+      "candles_to_resolve": 12,
+      "entry_timestamp": "2026-12-30 21:45:00-05:00",
+      "resolved_at": "2026-12-31T04:20:51.374080+00:00"
     }
   ],
   "trigger_candles": {
     "MGC": {
       "type": "PRIORITY_UPPER",
-      "trigger_timestamp": "2026-12-30 22:00:00-05:00",
-      "trigger_low": 3572.89990234375,
-      "trigger_high": 3581.60009765625
-    },
-    "MNQ": {
-      "type": "PRIORITY_UPPER",
-      "trigger_timestamp": "2026-12-30 22:00:00-05:00",
-      "trigger_low": 27857.25,
-      "trigger_high": 27878.5
+      "trigger_timestamp": "2026-12-30 22:45:00-05:00",
+      "trigger_low": 3577.699951171875,
+      "trigger_high": 3583.199951171875
     }
   },
   "sent_alerts": {
@@ -2606,6 +2614,10 @@
     "MGC_PRIORITY_UPPER_2026-12-30 22:00:00-05:00": "2026-12-31T03:21:07.433864+00:00",
     "MCL_CROSS_UPPER_2026-12-30 21:45:00-05:00": "2026-12-31T03:21:09.748020+00:00",
     "MNQ_PRIORITY_UPPER_2026-12-30 21:45:00-05:00": "2026-12-31T03:21:10.211144+00:00",
-    "MNQ_PRIORITY_UPPER_2026-12-30 22:00:00-05:00": "2026-12-31T03:21:12.531467+00:00"
+    "MNQ_PRIORITY_UPPER_2026-12-30 22:00:00-05:00": "2026-12-31T03:21:12.531467+00:00",
+    "MGC_PRIORITY_UPPER_2026-12-30 22:45:00-05:00": "2026-12-31T04:20:51.991997+00:00",
+    "MGC_CROSS_UPPER_2026-12-30 23:00:00-05:00": "2026-12-31T04:20:54.821853+00:00",
+    "MNQ_REVERSAL_BREAK_UPPER_2026-12-30 23:00:00-05:00": "2026-12-31T04:20:55.424569+00:00",
+    "MNQ_REVERSAL_CLOSE_UPPER_2026-12-30 23:00:00-05:00": "2026-12-31T04:20:58.297194+00:00"
   }
 }
