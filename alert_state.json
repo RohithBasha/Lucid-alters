@@ -1,7 +1,7 @@
 {
   "is_sleeping": false,
   "last_market_status": "OPEN",
-  "last_run_time": "2026-12-31T07:50:56.067501+00:00",
+  "last_run_time": "2026-12-31T07:55:44.230789+00:00",
   "tracked_signals": [
     {
       "symbol": "MCL",
@@ -13,7 +13,7 @@
       "risk": 0.12,
       "reward": 0.18,
       "entry_timestamp": "2026-12-31 02:00:00-05:00",
-      "candles_elapsed": 6,
+      "candles_elapsed": 7,
       "status": "TRACKING"
     }
   ],
