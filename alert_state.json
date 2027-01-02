@@ -1,7 +1,7 @@
 {
   "is_sleeping": false,
-  "last_market_status": "OPEN",
-  "last_run_time": "2027-01-01T19:25:41.875547+00:00",
+  "last_market_status": "CLOSED",
+  "last_run_time": "2027-01-02T00:30:47.760841+00:00",
   "tracked_signals": [],
   "signal_results": [
     {
